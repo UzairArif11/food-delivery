@@ -3,12 +3,12 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint",
     "type-check": "tsc --noEmit",
-    "build:ssg": "NODE_ENV=production next build",
+    "build:ssg": "node init && NODE_ENV=production next build",
     "export": "next export",
     "deploy:ssg": "npm run build:ssg && chmod +x deploy-ssg.sh && ./deploy-ssg.sh",
     "analyze": "ANALYZE=true next build"
